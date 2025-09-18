@@ -1,0 +1,106 @@
+[
+  {
+    "hudud": "Qoraqalpog'iston",
+    "ifloslanish": "O'rtacha",
+    "modda": "CO2",
+    "mashina": "Nexia",
+    "tirbandlik": "4",
+    "vaqt": "2025-09-18T08:20:00"
+  },
+  {
+    "hudud": "Toshkent",
+    "ifloslanish": "Yuqori",
+    "modda": "CO2",
+    "mashina": "Cobalt",
+    "tirbandlik": "5",
+    "vaqt": "2025-09-18T08:30:00"
+  },
+  {
+    "hudud": "Andijon",
+    "ifloslanish": "O'rtacha",
+    "modda": "NO2",
+    "mashina": "Damas",
+    "tirbandlik": "3",
+    "vaqt": "2025-09-18T08:35:00"
+  },
+  {
+    "hudud": "Farg'ona",
+    "ifloslanish": "Past",
+    "modda": "SO2",
+    "mashina": "Spark",
+    "tirbandlik": "2",
+    "vaqt": "2025-09-18T08:40:00"
+  },
+  {
+    "hudud": "Namangan",
+    "ifloslanish": "O'rtacha",
+    "modda": "NOx",
+    "mashina": "Matiz",
+    "tirbandlik": "3",
+    "vaqt": "2025-09-18T08:42:00"
+  },
+  {
+    "hudud": "Samarqand",
+    "ifloslanish": "Yuqori",
+    "modda": "CO",
+    "mashina": "Malibu",
+    "tirbandlik": "6",
+    "vaqt": "2025-09-18T08:50:00"
+  },
+  {
+    "hudud": "Buxoro",
+    "ifloslanish": "O'rtacha",
+    "modda": "NOx",
+    "mashina": "Nexia",
+    "tirbandlik": "4",
+    "vaqt": "2025-09-18T08:55:00"
+  },
+  {
+    "hudud": "Xorazm",
+    "ifloslanish": "Past",
+    "modda": "SO2",
+    "mashina": "Lacetti",
+    "tirbandlik": "2",
+    "vaqt": "2025-09-18T08:57:00"
+  },
+  {
+    "hudud": "Surxondaryo",
+    "ifloslanish": "Yuqori",
+    "modda": "CO",
+    "mashina": "Captiva",
+    "tirbandlik": "5",
+    "vaqt": "2025-09-18T09:00:00"
+  },
+  {
+    "hudud": "Qashqadaryo",
+    "ifloslanish": "O'rtacha",
+    "modda": "NO2",
+    "mashina": "Damas",
+    "tirbandlik": "3",
+    "vaqt": "2025-09-18T09:05:00"
+  },
+  {
+    "hudud": "Jizzax",
+    "ifloslanish": "Past",
+    "modda": "SO2",
+    "mashina": "Spark",
+    "tirbandlik": "2",
+    "vaqt": "2025-09-18T09:10:00"
+  },
+  {
+    "hudud": "Sirdaryo",
+    "ifloslanish": "O'rtacha",
+    "modda": "NOx",
+    "mashina": "Nexia",
+    "tirbandlik": "3",
+    "vaqt": "2025-09-18T09:12:00"
+  },
+  {
+    "hudud": "Navoiy",
+    "ifloslanish": "Past",
+    "modda": "SO2",
+    "mashina": "Matiz",
+    "tirbandlik": "2",
+    "vaqt": "2025-09-18T09:15:00"
+  }
+]

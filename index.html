@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Havo Ifloslanish Monitoring Tizimi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { font-family: 'Inter', sans-serif; margin: 0; padding: 0; background: #f4f6f9; }
+    header.hero { background: #0066cc; color: white; text-align: center; padding: 20px; }
+    .container { max-width: 1200px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
+    th { background: #0066cc; color: white; }
+    .controls { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .btn { background: #0066cc; color: white; border: none; padding: 6px 12px; cursor: pointer; border-radius: 5px; }
+    .btn:hover { background: #004a99; }
+    .badge { padding: 5px 10px; border-radius: 5px; color: white; font-size: 13px; }
+    .badge-high { background: red; }
+    .badge-medium { background: orange; }
+    .badge-good { background: green; }
+    .badge-unknown { background: gray; }
+  </style>
+</head>
+
+<body>
+  <header class="hero">
+    <h1>Havo Ifloslanish Monitoring Tizimi</h1>
+    <p class="subtitle">Chorrahalardan kelayotgan kamera natijalari asosida real vaqt monitoring</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="left">
+        <label for="filter">Hudud:</label>
+        <select id="filter">
+          <option value="">Barchasi</option>
+        </select>
+        <button id="refreshBtn" class="btn">Yangila</button>
+      </div>
+      <div class="right">
+        <span id="lastUpdated">Oxirgi yangilanish: —</span>
+      </div>
+    </section>
+
+    <div class="table-wrap">
+      <table id="monitorTable">
+        <thead>
+          <tr>
+            <th>Hudud</th>
+            <th>Ifloslanish darajasi</th>
+            <th>Ifloslantiruvchi modda</th>
+            <th>Mashina rusumi</th>
+            <th>Tirbandlik darajasi</th>
+            <th>Hisoblangan gaz chiqarish (g)</th>
+            <th>Vaqt</th>
+          </tr>
+        </thead>
+        <tbody>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+
+</html>
